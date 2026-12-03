@@ -6,9 +6,9 @@ on:
   workflow_dispatch: 
 
 env:
-  ACR_NAME: acrejercicio9438           # nombre de tu Azure Container Registry
-  IMAGE_NAME: app-ejercicio            # nombre de la imagen dentro del registro
-  WEBAPP_NAME: webapp-ejercicio-9438   # nombre de tu Web App for Containers
+  ACR_NAME: acrejercicio9438           
+  IMAGE_NAME: app-ejercicio            
+  WEBAPP_NAME: ordinario-ejercicio   
 
 jobs:
   build-and-deploy:
